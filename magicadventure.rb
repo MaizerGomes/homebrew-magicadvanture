@@ -1,15 +1,14 @@
 class Magicadventure < Formula
   desc "A terminal RPG with slot-based saves, turn-based combat, and optional multiplayer"
   homepage "https://github.com/MaizerGomes/magicadvanture"
-  version "7.3"
-
+  version "8.0.1"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v7.3/magicadventure-mac-arm"
-      sha256 "3cc646a24f982b3453a9931df8a6be09e93e807fa27a6897c7414a9dde8ee29a"
+      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.1/magicadventure-mac-arm"
+      sha256 "feafa00a98717fa77423937bbe9951e1e0cfdb7cd0993dad6579091e63861983"
     else
-      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v7.3/magicadventure-mac-64"
-      sha256 "2e06c15bb6c133894e548ed7b74353ef9b64e2cbb6c3d0b650dc820dfc749928"
+      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.1/magicadventure-mac-64"
+      sha256 "1d0c961fd1856c95659ac98500000b95155b244610802bc8f72fe14e94e653a6"
     end
   end
 
@@ -20,5 +19,9 @@ class Magicadventure < Formula
     raise "magicadventure binary not found in buildpath" unless binary
 
     bin.install binary => "magicadventure"
+  end
+
+  test do
+    assert shell_output("#{bin}/magicadventure").include?("Magic Adventure")
   end
 end
