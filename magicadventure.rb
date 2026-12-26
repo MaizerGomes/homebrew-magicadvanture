@@ -1,14 +1,14 @@
 class Magicadventure < Formula
   desc "A terminal RPG with slot-based saves, turn-based combat, and optional multiplayer"
   homepage "https://github.com/MaizerGomes/magicadvanture"
-  version "8.0.1"
+  version "8.0.2"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.1/magicadventure-mac-arm"
-      sha256 "feafa00a98717fa77423937bbe9951e1e0cfdb7cd0993dad6579091e63861983"
+      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.2/magicadventure-mac-arm"
+      sha256 "42dd25ed91143bdc47c844fa2069425da5c9e63e9aeb3e30ea270a008df7d795"
     else
-      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.1/magicadventure-mac-64"
-      sha256 "1d0c961fd1856c95659ac98500000b95155b244610802bc8f72fe14e94e653a6"
+      url "https://github.com/MaizerGomes/magicadvanture/releases/download/v8.0.2/magicadventure-mac-64"
+      sha256 "ecad172b732ec900e2e3446510eff14f8522f6fe964feb30993addf1798cf0fe"
     end
   end
 
